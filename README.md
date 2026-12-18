@@ -14,6 +14,7 @@ AI Content Creator und Spezialist für Agentenautomatisierung aus Kiel mit Hinte
 
 - Teilnahme am interdisziplinären Fachtag „Kinder von Inhaftierten“, Kiel, Dezember 2026 (Teilnahmebescheinigung, Netzwerk Kinder von Inhaftierten)
 
+- „Betreuung und Unterstützung von Jugendlichen und jungen Erwachsenen (13–23 Jahre) mit Migrationshintergrund im Projekt ‚Integration durch Integrierte‘“
 Meine Schwerpunkte sind KI-gestützte Content-Erstellung, AI-Tools, Video- und Skriptproduktion sowie die Entwicklung und Automatisierung von AI-Agenten und digitalen Workflows. Ich verbinde technisches Verständnis, kreative Medienproduktion und mehrsprachige Kommunikation.
 
 
