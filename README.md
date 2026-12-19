@@ -22,3 +22,9 @@ Meine Schwerpunkte sind KI-gestützte Content-Erstellung, AI-Tools, Video- und S
 
 
 AI Content Creator and Agent Automation specialist based in Kiel, with a background in telecommunications and customer operations. Since 2018, I have worked as a cultural mediator with the German Red Cross (DRK), supporting intercultural understanding and communication.
+
+### Projects
+
+- **SEAT 2A** — an AI experimental short film; I work on the script, AI video generation, local QC and the edit.
+- **AI agent automation** — practical automation for content and job-search workflows.
+- **من الرف للمعدة** — an Arabic clean-label food education project.
